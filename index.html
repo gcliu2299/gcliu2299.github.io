@@ -101,6 +101,8 @@
     .tags span { background:#e5edfd; color:#4464a0; }
     .card .project-link { color:#356bc3; }
     .contact { background:#fff; }
+      .perception-card .visual { overflow:hidden; background:#e7eef9; }
+    .perception-card .visual img { display:block; width:100%; height:100%; object-fit:cover; }
   </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3B4JJNMVJ"></script>
@@ -156,6 +158,15 @@
             <p>Led a nine-person team developing a steel-structure climbing inspection prototype, integrating sensing, corrosion segmentation, and remote control. Prototype climbing performance was tested.</p>
             <div class="tags"><span>Python</span><span>PyTorch</span><span>OpenCV</span><span>U-Net</span><span>Robotics</span><span>Embedded Systems</span></div>
             <span class="project-link">View project & demo ↗</span>
+          </div>
+        </a>
+        <a class="card perception-card" href="perception.html" aria-label="View 3D Perception project, detection videos and interactive replay">
+          <div class="visual"><img src="assets/perception/cover.jpg" alt="Real street scene with predicted 3D vehicle boxes and road boundaries" loading="lazy"></div>
+          <div class="card-body">
+            <h3>3D Perception — Detection &amp; Road Mapping</h3>
+            <p>Evaluated camera and LiDAR perception models, optimized data preparation, and combined object and road predictions in dynamic videos and interactive 3D visualization.</p>
+            <div class="tags"><span>PyTorch</span><span>BEVFusion</span><span>BEVFormer</span><span>MapTRv2</span><span>nuScenes</span><span>Three.js</span></div>
+            <span class="project-link">View project &amp; demo ↗</span>
           </div>
         </a>
         <a class="card nlcad-card" href="nlcad.html" aria-label="View NLCAD project and demo">
